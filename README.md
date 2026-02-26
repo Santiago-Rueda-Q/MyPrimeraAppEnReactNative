@@ -14,7 +14,7 @@ Esta es mi primera aplicación móvil desarrollada con **React Native** y **Expo
 - **Navegación Fluida:** Implementación de *React Navigation (Stack)* para transiciones profesionales entre pantallas.
 - **Buscador Interactivo:** Filtrado en tiempo real de tecnologías.
 - **Modo Claro / Oscuro:** Implementación de un sistema de temas dinámico mediante React Context API.
-- **Diseño Profesional:** Uso de iconos vectoriales (`@expo/vector-icons`) en lugar de emojis.
+- **Diseño Profesional:** Uso de iconos vectoriales (`@expo/vector-icons`).
 - **Arquitectura Escalable:** Separación total de lógica y estilos.
 
 ---
@@ -30,7 +30,7 @@ MiPrimeraApp/
 │   ├── navigation/       # Configuración del Stack de navegación
 │   ├── data/             # Fuentes de datos (Mock Data)
 │   ├── context/          # Gestión del estado global (ThemeContext)
-│   └── styles/           # ⬅️ CENTRALIZACIÓN DE ESTILOS
+│   └── styles/           # Centralización de estilos
 │       ├── colors.ts     # Paleta de colores (Light/Dark themes)
 │       ├── components/   # Estilos específicos de componentes
 │       └── screens/      # Estilos específicos de pantallas
@@ -56,9 +56,9 @@ La aplicación cuenta con una funcionalidad nativa de **cambio de modo claro y o
 
 | Pantalla | Modo Claro | Modo Oscuro |
 | :--- | :---: | :---: |
-| **Home** | ![Home Light](./evidencias/home_light.png) | ![Home Dark](./evidencias/home_dark.png) |
-| **Tecnologías** | ![Tech Light](./evidencias/tech_light.png) | ![Tech Dark](./evidencias/tech_dark.png) |
-| **Acerca De** | ![About Light](./evidencias/about_light.png) | ![About Dark](./evidencias/about_dark.png) |
+| **Home** | ![Home Light](./evidencias/HomeWhite.jpeg) | ![Home Dark](./evidencias/HomeBlack.jpeg) |
+| **Tecnologías** | ![Tech Light](./evidencias/TechWhite.jpeg) | ![Tech Dark](./evidencias/TechBlack.jpeg) |
+| **Acerca De** | ![About Light](./evidencias/AboutWhite.jpeg) | ![About Dark](./evidencias/AboutBlack.jpeg) |
 
 ---
 
