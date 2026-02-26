@@ -57,7 +57,7 @@ La aplicación cuenta con una funcionalidad nativa de **cambio de modo claro y o
 | Pantalla | Modo Claro | Modo Oscuro |
 | :--- | :---: | :---: |
 | **Home** | ![Home Light](./evidencias/HomeWhite.jpeg) | ![Home Dark](./evidencias/HomeBlack.jpeg) |
-| **Tecnologías** | ![Tech Light](./evidencias/TechWhite.jpeg) | ![Tech Dark](./evidencias/TechBlack.jpeg) |
+| **Tecnologías** | ![Tech Light](./evidencias/TechnologiesWhite.jpeg) | ![Tech Dark](./evidencias/TechnologiesBlack.jpeg) |
 | **Acerca De** | ![About Light](./evidencias/AboutWhite.jpeg) | ![About Dark](./evidencias/AboutBlack.jpeg) |
 
 ---
